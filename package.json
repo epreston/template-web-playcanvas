@@ -27,7 +27,7 @@
     "vite": "^8.4.6"
   },
   "dependencies": {
-    "playcanvas": "^2.24.3"
+    "playcanvas": "^2.25.0"
   },
   "allowScripts": {
     "esbuild": true
